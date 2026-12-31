@@ -6,7 +6,7 @@
   "repository": "github:mmatokovic/venushotyoga",
   "license": "Apache-2.0",
   "private": true,
-  "packageManager": "pnpm@11.25.0",
+  "packageManager": "pnpm@11.29.2",
   "devDependencies": {
     "@cspell/dict-hr-hr": "3.1.5",
     "@hotwired/turbo": "^8.0.23",
