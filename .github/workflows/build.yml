@@ -69,7 +69,8 @@ jobs:
 
       - name: Lighthouse (mobile and desktop)
         run: |
-          export CHROME_PATH=$(node -p "require('playwright').chromium.executablePath()")
+          export CHROME_PATH=$(command -v google-chrome)
+          "$CHROME_PATH" --version
           pnpm test:lighthouse
           LHCI_FORM_FACTOR=desktop pnpm test:lighthouse
 
