@@ -18,6 +18,21 @@ Build exactly like CI and Netlify do:
 hugo --gc --minify --panicOnWarning
 ```
 
+Quality checks use Hugo's pinned release and `gotmplfmt` 0.5.0, Markdown lint and CSpell with English and Croatian dictionaries. Run `pnpm lint:markdown`, `pnpm lint:spelling`, and `gotmplfmt -l layouts` locally. The CSpell configuration distinguishes accepted yoga vocabulary and names from file-specific legacy copy exceptions; new editorial changes should be checked rather than adding new exceptions indiscriminately.
+
+For browser checks after building, run:
+
+```sh
+pnpm exec playwright install --with-deps chromium
+pnpm test:browser
+pnpm test:lighthouse
+LHCI_FORM_FACTOR=desktop pnpm test:lighthouse
+```
+
+The browser suite uses a local static server and mocks form submissions; no real bookings, analytics consent or CMS login requests are made. Lighthouse uses three runs per language and form factor, a median performance floor of 85 (target 90+), and accessibility, best-practices and SEO floors of 95. Reports are retained as CI artifacts. Local scores are not a guarantee of production performance.
+
+The enforced CSP restricts plugin objects, base URLs and embedding. The remaining policy is report-only until an authorized editor can exercise Decap/Netlify Identity login and editing on a preview, and analytics consent, embedded maps/video and hosted form delivery can be verified. No production service is tested by sending real data.
+
 See [CLAUDE.md](CLAUDE.md) for how the site is put together.
 
 ## Branches

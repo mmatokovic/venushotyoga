@@ -2,71 +2,71 @@
 {{- $links := hugo.Data.links }}
 {{- $input := "field mt-1" }}
 <div class="relative mx-auto max-w-7xl px-4 pb-8 text-stone-600 sm:px-6 sm:pb-12 lg:px-8 lg:pb-16">
-  <h1 class="sr-only">{{ .Title }}</h1>
-  <div class="mt-0 mb-8 flex flex-wrap sm:flex-nowrap md:mt-10">
-    <div class="relative h-96 w-full overflow-hidden rounded-2xl bg-stone-200 sm:me-10 sm:h-auto md:w-1/2 lg:w-2/3">
-      <div data-map data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d408.0316221827887!2d15.976189358966554!3d45.81365157522736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4765d7433d3f99dd%3A0x2ef7bf07f917f496!2sVenus%20hot%20yoga!5e1!3m2!1shr!2shr!4v1694898746823!5m2!1shr!2shr" data-title="{{ T "map_title" }}" class="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-bright-yellow p-6 text-center">
-        {{ partial "icons/location" "size-10 text-camel-dark" }}
-        <address class="text-lg text-ink not-italic">{{ $links.adresa }}</address>
-        <p class="max-w-sm text-sm text-stone-700">{{ T "map_notice" }}</p>
-        <div class="flex flex-wrap justify-center gap-3">
-          <button type="button" data-map-load class="btn btn-sm">{{ T "map_show" }}</button>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query={{ printf "Venus hot yoga, %s" $links.adresa | urlquery }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">{{ T "map_open" }}<span class="sr-only"> ({{ T "opens_in_new_tab" }})</span></a>
-        </div>
-      </div>
-    </div>
-    <div class="mt-8 flex w-full flex-col md:ms-auto md:mt-0 md:w-1/2 md:py-8 lg:w-1/3">
-      <form name="contact" method="post" data-netlify="true" data-turbo="false" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="contact">
-        <p hidden><label>Bot field <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <h2 class="mb-1 text-lg font-medium text-ink">{{ T "contact" }}</h2>
-        <p class="mb-5 leading-relaxed">{{ T "contact_question" }}</p>
-        <p class="mb-5 leading-relaxed">{{ T "contact_information" }}</p>
-        <div class="mb-5">
-          <label for="name" class="text-sm font-medium text-stone-700">{{ T "contact_name" }}</label>
-          <input type="text" id="name" name="name" autocomplete="name" required class="{{ $input }}">
-        </div>
-        <div class="mb-5">
-          <label for="email" class="text-sm font-medium text-stone-700">{{ T "contact_email" }}</label>
-          <input type="email" id="email" name="email" autocomplete="email" required class="{{ $input }}">
-        </div>
-        <div class="mb-5">
-          <label for="message" class="text-sm font-medium text-stone-700">{{ T "contact_message" }}</label>
-          <textarea id="message" name="message" required class="{{ $input }} h-32 resize-none leading-6"></textarea>
-        </div>
-        <button type="submit" class="btn">{{ T "contact_enquiry" }}</button>
-        <p data-form-success hidden role="status" class="mt-2 text-sm text-green-700">{{ T "contact_success" }}</p>
-        <p data-form-error hidden role="alert" class="mt-2 text-sm text-red-700">{{ T "form_error" }}</p>
-      </form>
-    </div>
-  </div>
-  {{- $info := "flex items-start gap-4 rounded-2xl border border-stone-200 bg-white p-5 shadow-xs" }}
-  {{- $icon := "flex size-11 shrink-0 items-center justify-center rounded-full bg-cosmic-latte text-camel-dark ring-1 ring-camel/30" }}
-  <ul class="mb-12 grid gap-4 md:grid-cols-3">
-    <li class="{{ $info }}">
-      <span class="{{ $icon }}">{{ partial "icons/location" "size-5" }}</span>
-      <div>
-        <h2 class="text-sm font-semibold text-stone-500">{{ T "contact_address" }}</h2>
-        <address class="mt-1 text-ink not-italic">{{ $links.adresa }}<br><span class="text-stone-600">{{ T "contact_location" }}</span></address>
-      </div>
-    </li>
-    <li class="{{ $info }}">
-      <span class="{{ $icon }}">{{ partial "icons/mail" "size-5" }}</span>
-      <div class="min-w-0">
-        <h2 class="text-sm font-semibold text-stone-500">{{ T "contact_email" }}</h2>
-        <a href="mailto:{{ $links.mail }}" class="mt-1 block break-all text-camel-dark underline decoration-camel/40 underline-offset-4 hover:decoration-camel-dark">{{ $links.mail }}</a>
-      </div>
-    </li>
-    <li class="{{ $info }}">
-      <span class="{{ $icon }}">{{ partial "icons/phone" "size-5" }}</span>
-      <div>
-        <h2 class="text-sm font-semibold text-stone-500">{{ T "contact_phone" }}</h2>
-        <a href="tel:{{ partial "utils/phone-intl" $links.tel }}" class="mt-1 block whitespace-nowrap text-camel-dark underline decoration-camel/40 underline-offset-4 hover:decoration-camel-dark">{{ $links.tel }}</a>
-      </div>
-    </li>
-  </ul>
-  <div class="prose prose-lg prose-stone max-w-none prose-headings:text-ink prose-h2:font-semibold prose-h2:text-camel-dark prose-h3:font-semibold prose-img:rounded-2xl prose-img:h-auto prose-img:w-full prose-td:inline-block md:prose-td:table-cell">
-    {{ .Content }}
-  </div>
+	<h1 class="sr-only">{{ .Title }}</h1>
+	<div class="mt-0 mb-8 flex flex-wrap sm:flex-nowrap md:mt-10">
+		<div class="relative h-96 w-full overflow-hidden rounded-2xl bg-stone-200 sm:me-10 sm:h-auto md:w-1/2 lg:w-2/3">
+			<div data-map data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d408.0316221827887!2d15.976189358966554!3d45.81365157522736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4765d7433d3f99dd%3A0x2ef7bf07f917f496!2sVenus%20hot%20yoga!5e1!3m2!1shr!2shr!4v1694898746823!5m2!1shr!2shr" data-title="{{ T "map_title" }}" class="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-bright-yellow p-6 text-center">
+				{{ partial "icons/location" "size-10 text-camel-dark" }}
+				<address class="text-lg text-ink not-italic">{{ $links.adresa }}</address>
+				<p class="max-w-sm text-sm text-stone-700">{{ T "map_notice" }}</p>
+				<div class="flex flex-wrap justify-center gap-3">
+					<button type="button" data-map-load class="btn btn-sm">{{ T "map_show" }}</button>
+					<a href="https://www.google.com/maps/search/?api=1&amp;query={{ printf "Venus hot yoga, %s" $links.adresa | urlquery }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">{{ T "map_open" }}<span class="sr-only"> ({{ T "opens_in_new_tab" }})</span></a>
+				</div>
+			</div>
+		</div>
+		<div class="mt-8 flex w-full flex-col md:ms-auto md:mt-0 md:w-1/2 md:py-8 lg:w-1/3">
+			<form name="contact" method="post" data-netlify="true" data-turbo="false" netlify-honeypot="bot-field">
+				<input type="hidden" name="form-name" value="contact">
+				<p hidden><label>Bot field <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+				<h2 class="mb-1 text-lg font-medium text-ink">{{ T "contact" }}</h2>
+				<p class="mb-5 leading-relaxed">{{ T "contact_question" }}</p>
+				<p class="mb-5 leading-relaxed">{{ T "contact_information" }}</p>
+				<div class="mb-5">
+					<label for="name" class="text-sm font-medium text-stone-700">{{ T "contact_name" }}</label>
+					<input type="text" id="name" name="name" autocomplete="name" required class="{{ $input }}">
+				</div>
+				<div class="mb-5">
+					<label for="email" class="text-sm font-medium text-stone-700">{{ T "contact_email" }}</label>
+					<input type="email" id="email" name="email" autocomplete="email" required class="{{ $input }}">
+				</div>
+				<div class="mb-5">
+					<label for="message" class="text-sm font-medium text-stone-700">{{ T "contact_message" }}</label>
+					<textarea id="message" name="message" required class="{{ $input }} h-32 resize-none leading-6"></textarea>
+				</div>
+				<button type="submit" class="btn">{{ T "contact_enquiry" }}</button>
+				<p data-form-success hidden role="status" class="mt-2 text-sm text-green-700">{{ T "contact_success" }}</p>
+				<p data-form-error hidden role="alert" class="mt-2 text-sm text-red-700">{{ T "form_error" }}</p>
+			</form>
+		</div>
+	</div>
+	{{- $info := "flex items-start gap-4 rounded-2xl border border-stone-200 bg-white p-5 shadow-xs" }}
+	{{- $icon := "flex size-11 shrink-0 items-center justify-center rounded-full bg-cosmic-latte text-camel-dark ring-1 ring-camel/30" }}
+	<ul class="mb-12 grid gap-4 md:grid-cols-3">
+		<li class="{{ $info }}">
+			<span class="{{ $icon }}">{{ partial "icons/location" "size-5" }}</span>
+			<div>
+				<h2 class="text-sm font-semibold text-stone-500">{{ T "contact_address" }}</h2>
+				<address class="mt-1 text-ink not-italic">{{ $links.adresa }}<br><span class="text-stone-600">{{ T "contact_location" }}</span></address>
+			</div>
+		</li>
+		<li class="{{ $info }}">
+			<span class="{{ $icon }}">{{ partial "icons/mail" "size-5" }}</span>
+			<div class="min-w-0">
+				<h2 class="text-sm font-semibold text-stone-500">{{ T "contact_email" }}</h2>
+				<a href="mailto:{{ $links.mail }}" class="mt-1 block break-all text-camel-dark underline decoration-camel/40 underline-offset-4 hover:decoration-camel-dark">{{ $links.mail }}</a>
+			</div>
+		</li>
+		<li class="{{ $info }}">
+			<span class="{{ $icon }}">{{ partial "icons/phone" "size-5" }}</span>
+			<div>
+				<h2 class="text-sm font-semibold text-stone-500">{{ T "contact_phone" }}</h2>
+				<a href="tel:{{ partial "utils/phone-intl" $links.tel }}" class="mt-1 block whitespace-nowrap text-camel-dark underline decoration-camel/40 underline-offset-4 hover:decoration-camel-dark">{{ $links.tel }}</a>
+			</div>
+		</li>
+	</ul>
+	<div class="prose prose-lg prose-stone max-w-none prose-headings:text-ink prose-h2:font-semibold prose-h2:text-camel-dark prose-h3:font-semibold prose-img:rounded-2xl prose-img:h-auto prose-img:w-full prose-td:inline-block md:prose-td:table-cell">
+		{{ .Content }}
+	</div>
 </div>
 {{ end }}

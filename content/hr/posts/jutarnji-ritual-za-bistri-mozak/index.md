@@ -32,8 +32,6 @@ Pobjedničko disanje: Na udah podižemo ruke postrance gore i dotaknemo dlanove,
 
 ![čučanj](/images/cucanj.jpg "čučanj")
 
-
-
 Kava ili čaj pod uvjetom da su bez mlijeka i šećera zdravi su napici koji pomažu buđenju, ali ako ih ne volite ili ne želite gubiti vrijeme na ispijanje kave možete popiti šalicu tople vode ili vode s limunom. Poslije vode s limunom nikako ne perite zube (možete prije). Ovaj dio pomaže probavi i čišćenju organizma.
 
 Ja osobno najviše volim redoslijed kava, hladan tuš pa vježbanje, ali svaka kombinacija je učinkovita!

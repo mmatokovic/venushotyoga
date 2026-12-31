@@ -1,0 +1,296 @@
+{
+  "version": "0.2",
+  "language": "en,hr",
+  "import": [
+    "@cspell/dict-hr-hr/cspell-ext.json"
+  ],
+  "files": [
+    "content/**/*.md",
+    "README.md"
+  ],
+  "languageSettings": [
+    {
+      "languageId": "markdown",
+      "locale": "hr",
+      "dictionaries": [
+        "hr-hr"
+      ]
+    }
+  ],
+  "overrides": [
+    {
+      "filename": "content/hr/**/*.md",
+      "language": "hr,en"
+    },
+    {
+      "filename": "content/en/**/*.md",
+      "language": "en,hr"
+    },
+    {
+      "filename": "content/en/hot-yoga.md",
+      "ignoreWords": [
+        "Restorativan"
+      ]
+    },
+    {
+      "filename": "content/hr/about.md",
+      "ignoreWords": [
+        "boksing",
+        "fakuletetu",
+        "fakuletu",
+        "Himalayama",
+        "katama",
+        "kojenima",
+        "neinvanzivnim",
+        "podjeljenih",
+        "pohada",
+        "pohadja",
+        "studia",
+        "takođe"
+      ]
+    },
+    {
+      "filename": "content/hr/book.md",
+      "ignoreWords": [
+        "fitnessa",
+        "kretne",
+        "progamima",
+        "vjernanevisticjoga"
+      ]
+    },
+    {
+      "filename": "content/hr/faq.md",
+      "ignoreWords": [
+        "Preporučamo"
+      ]
+    },
+    {
+      "filename": "content/hr/hot-yoga.md",
+      "ignoreWords": [
+        "benefita",
+        "dezodorane",
+        "exscercise",
+        "fokusiranijima",
+        "maila",
+        "pokrtljivije",
+        "preporučamo",
+        "Restorativan",
+        "takođe",
+        "toxini"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/6-trikova-kako-se-pomladiti,-smršaviti-i-osjećati-se-bolje-u-kratkom-vremenskom-periodu/index.md",
+      "ignoreWords": [
+        "Pruzmite"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/jutarnji-ritual-za-bistri-mozak/index.md",
+      "ignoreWords": [
+        "jogijska",
+        "potiće",
+        "uhvatnimo"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/kako-yogom-pobijediti-zimsku-depresiju/index.md",
+      "ignoreWords": [
+        "asane",
+        "Asane",
+        "asanu",
+        "Božično",
+        "detoksifikaciju",
+        "zimksa"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/prvi-yoga-vikend-u-poreču-2021/index.md",
+      "ignoreWords": [
+        "Diamant",
+        "diasnja",
+        "dotoks",
+        "jogijskom",
+        "Krešo",
+        "mailu",
+        "pranayame",
+        "Rubić",
+        "Tancica",
+        "Valamar",
+        "Vučković",
+        "weekenda",
+        "yogijskih",
+        "Škrinjarić"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/tko-se-boji-yoge-još/index.md",
+      "ignoreWords": [
+        "asane",
+        "kodex",
+        "lućenja",
+        "multikulturalnost",
+        "nekompetitivna",
+        "Ocjeniti",
+        "Padangustasana",
+        "razlizličite",
+        "Takođe",
+        "žljezda"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/trčanje-i-yoga-–-ljubav-na-prvi-pogled/index.md",
+      "ignoreWords": [
+        "asane",
+        "avansirala",
+        "benefite",
+        "Chicagu",
+        "Feron",
+        "izdržljvost",
+        "nadopunjuje",
+        "naprednjih",
+        "popoljšava",
+        "povečala",
+        "preporuča",
+        "prodiše",
+        "prodišem",
+        "psoasa",
+        "Pušec",
+        "skračuju",
+        "snacu",
+        "svugjde",
+        "Takođe"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/zasto-nam-trebaju-yoga-vikendi/index.md",
+      "ignoreWords": [
+        "asane",
+        "clasevi",
+        "nenaporan",
+        "Oskar",
+        "Padangustasana",
+        "preporučam",
+        "retreata",
+        "retreatu",
+        "Rubic",
+        "svakodnevnice",
+        "Takođe",
+        "Valamar",
+        "Vučković"
+      ]
+    },
+    {
+      "filename": "content/hr/posts/što-nas-čini-starijima/index.md",
+      "ignoreWords": [
+        "osmjeh",
+        "Padangustasana",
+        "Prekomjerena",
+        "psoasa"
+      ]
+    },
+    {
+      "filename": "content/hr/pricing.md",
+      "ignoreWords": [
+        "Cijenik",
+        "cijenik"
+      ]
+    },
+    {
+      "filename": "content/hr/rejuvenation.md",
+      "ignoreWords": [
+        "aparart",
+        "asistirane",
+        "Besancon",
+        "biopsiom",
+        "Chicagu",
+        "elastina",
+        "hialurona",
+        "izbubiti",
+        "Lpgu",
+        "neinvanzivna",
+        "neinvanzivni",
+        "podbradka",
+        "pomladivanje",
+        "rijeđe",
+        "rijeđim",
+        "Takođe",
+        "takođe",
+        "zaosta"
+      ]
+    }
+  ],
+  "ignoreRegExpList": [
+    "/\\{\\{[^}]*\\}\\}/g",
+    "/(?<=\\]\\()[^)]+(?=\\))/g"
+  ],
+  "words": [
+    "asanama",
+    "asanas",
+    "asanom",
+    "Babaji",
+    "Besançon",
+    "Bikram",
+    "Budokai",
+    "Cellu",
+    "Celziusa",
+    "Decap",
+    "Delhiju",
+    "Desai",
+    "Detoksifikacija",
+    "Emin",
+    "Endermologija",
+    "Endermology",
+    "Furjan",
+    "gotmplfmt",
+    "Haidakan",
+    "Hatha",
+    "Himalajama",
+    "hotyoga",
+    "hyaluronic",
+    "Isaković",
+    "Iyengar",
+    "kardio",
+    "Krishnamacharye",
+    "Langa",
+    "Langov",
+    "LHCI",
+    "Maletić",
+    "Mandić",
+    "Matoković",
+    "mmatokovic",
+    "Mobilift",
+    "Mobylift",
+    "Morarji",
+    "nasolabial",
+    "nazolabijalne",
+    "Netlify",
+    "Nevistic",
+    "Nevistić",
+    "Nikky",
+    "pilatesa",
+    "Pojatina",
+    "pranayama",
+    "Refleksologija",
+    "restorativna",
+    "samopomlađivanje",
+    "Sankalpa",
+    "Savasana",
+    "Savasane",
+    "Tkalčića",
+    "Universitaire",
+    "UNYP",
+    "vazodilataciju",
+    "venushotyoga",
+    "Vjerna",
+    "Vjernina",
+    "Vrksasana",
+    "yoge",
+    "yogijima",
+    "yogijska",
+    "yogijskim",
+    "yogijskog",
+    "yogom",
+    "yogu"
+  ]
+}

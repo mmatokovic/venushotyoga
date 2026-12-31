@@ -25,8 +25,6 @@ Posebna priča je disanje u yogi, osim vježbi dubokog disanja koje pomaže pove
 
 Sustav yoga asana ili pozicija star je između 3 i 4 tisuće godina no taj se sustav intenzivno razvija pogotovo od kada je yoga postala popularna na zapadu s dolaskom prvih učitelja yoge sredinom prošlog stoljeća pa do masovne popularnosti yoge otprilike 1990tih. Tada sam živjela u Americi u Chicagu i sjećam se kako su knjige o yogi preplavile knjižare i odjednom se svugjde mogla vježbati yoga. Danas se yoga pozicije znanstveno proučavaju i dokazuje se njihova vrijednost ne samo na mišićno koštani sustav već i na sve ostale sustave u tijelu koje popoljšava i što nas sve veseli pomlađuje. Npr naše žlijezde s unutrašnjim izlučivanjem s godinama se ulijene a vježbanjem asana pritišćemo ih i stimuliramo te one ponovo djelovati kao u mladosti, balansira metabolizam i apetit te redovitim vježbanjem yoge idealna težina više nije nedostižna. Moždane funkcije se poboljšavaju i osim što bolje pamtimo i kreativniji smo, možemo dostići i stanje mira bez neželjenih misli.Yoga se često preporuča i sportašima kao dodatna aktivnost za sprečavanje ozljeda i u fazi odmora i oporavka.
 
- 
-
 Evo što strastvene trkačice s puno kilometara u nogama kažu:
 
 **Mara Pušec:**\
@@ -40,7 +38,5 @@ Yoga mi daje snagu mojim mišićima za bolje trčanje, te snacu i izdržljivost 
 
 **Marijana Liszt:**\
 ” Za mene hot yoga čini savršenu ravnotežu trčanju. Po prirodi nisam fleksibilna, a od trčanja postajem jos tvrđa i skračuju se tetive. Neopisivo mi je važno istezanje koje puno lakše i bolje mogu postići uz hot yogu u grijanoj prostoriji. Obožavam taj osjećaj ugode u pojedinim asanama. Kada redovito vježbam yogu nemam bolova u donjem dijelu leđa što me uz trčanje, a bez yoge, uvijek prati! Takođe sam avansirala i vezano uz disanje. Tehnike disanja koje nas uči Vjerna pomažu mi i u trčanju. Općenito mislim da sam našla svoju dobitnu kombinaciju! ”
-
- 
 
 **O yogi kao i o trčanju napisano je jako puno no da bi ste zaista osjetili njihovu ljepotu i dobrobiti probajte i to ne samo jednom…dajte si šansu za ljubav na drugi pogled.**

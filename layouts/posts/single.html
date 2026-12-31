@@ -1,47 +1,47 @@
 {{ define "main" }}
 <article class="mx-auto my-8 max-w-7xl px-4 py-5 sm:px-6 lg:px-8 text-stone-600">
-  <header>
-    <h1 class="mt-4 mb-4 text-2xl font-medium text-ink sm:text-3xl">{{ .Title }}</h1>
-    <div class="mb-4 flex w-full flex-wrap items-center gap-3 border-b-2 border-stone-100 pb-4">
-      {{- with .Params.tags }}
-      <p class="sr-only">{{ T "tags" }}:</p>
-      <ul class="flex flex-wrap gap-2">{{ range . }}<li class="rounded-full bg-cosmic-latte px-3 py-1 text-xs font-medium text-camel-dark ring-1 ring-camel/30">{{ . }}</li>{{ end }}</ul>
-      {{- end }}
-      <p class="ms-auto inline-flex items-center border-e-2 border-stone-200 py-1 pe-3 text-sm leading-none text-stone-500">
-        <svg class="me-1 size-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-        {{ T "reading_time" (partial "utils/reading-time" .) }}
-      </p>
-      <time class="text-sm leading-none text-stone-500" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format site.Params.dateFormat }}</time>
-    </div>
-    {{- with partial "utils/page-image" . }}
-    <div class="overflow-hidden rounded-lg">
-      {{ partial "image" (dict "resource" . "width" 1200 "alt" "" "loading" "eager" "fetchpriority" "high" "class" "h-auto w-full object-cover object-center") }}
-    </div>
-    {{- end }}
-  </header>
-  <div class="measure prose prose-lg prose-stone mt-10 max-w-none prose-headings:text-ink prose-h2:font-semibold prose-h2:text-camel-dark prose-h3:font-semibold prose-a:text-camel-dark prose-a:decoration-camel/40 prose-a:underline-offset-4 hover:prose-a:decoration-camel-dark prose-figcaption:text-center">
-    {{ .Content }}
-  </div>
-  <footer>
-    <section class="mt-6 flex flex-col items-center justify-center border-t border-stone-200 py-6 text-center">
-      <h2 class="font-semibold">{{ T "share_article" }}</h2>
-      {{- $share := "flex size-12 items-center justify-center rounded-full border border-stone-300 transition hover:border-camel hover:text-camel-dark" }}
-      <ul class="mt-6 flex gap-8">
-        <li><a class="{{ $share }}" target="_blank" rel="noopener noreferrer" aria-label="Facebook" href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}">{{ partial "icons/facebook" "size-6" }}</a></li>
-        <li><a class="{{ $share }}" target="_blank" rel="noopener noreferrer" aria-label="X" href="https://x.com/intent/post?text={{ .Title | urlquery }}&amp;url={{ .Permalink | urlquery }}">{{ partial "icons/x" "size-5" }}</a></li>
-        <li><a class="{{ $share }}" aria-label="{{ T "contact_email" }}" href="mailto:?subject={{ printf "%s: %s" site.Params.orgName .Title | urlquery }}&amp;body={{ .Permalink | urlquery }}">{{ partial "icons/mail" "size-5" }}</a></li>
-      </ul>
-    </section>
-    {{- if or .PrevInSection .NextInSection }}
-    <nav aria-label="{{ T "more_posts" }}" class="flex w-full flex-wrap items-center justify-between gap-3">
-      {{- with .PrevInSection }}
-      <a href="{{ .RelPermalink }}">&lsaquo; {{ .Title }}</a>
-      {{- end }}
-      {{- with .NextInSection }}
-      <a href="{{ .RelPermalink }}" class="ms-auto text-end">{{ .Title }} &rsaquo;</a>
-      {{- end }}
-    </nav>
-    {{- end }}
-  </footer>
+	<header>
+		<h1 class="mt-4 mb-4 text-2xl font-medium text-ink sm:text-3xl">{{ .Title }}</h1>
+		<div class="mb-4 flex w-full flex-wrap items-center gap-3 border-b-2 border-stone-100 pb-4">
+			{{- with .Params.tags }}
+				<p class="sr-only">{{ T "tags" }}:</p>
+				<ul class="flex flex-wrap gap-2">{{ range . }}<li class="rounded-full bg-cosmic-latte px-3 py-1 text-xs font-medium text-camel-dark ring-1 ring-camel/30">{{ . }}</li>{{ end }}</ul>
+			{{- end }}
+			<p class="ms-auto inline-flex items-center border-e-2 border-stone-200 py-1 pe-3 text-sm leading-none text-stone-500">
+				<svg class="me-1 size-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+				{{ T "reading_time" (partial "utils/reading-time" .) }}
+			</p>
+			<time class="text-sm leading-none text-stone-500" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format site.Params.dateFormat }}</time>
+		</div>
+		{{- with partial "utils/page-image" . }}
+			<div class="overflow-hidden rounded-lg">
+				{{ partial "image" (dict "resource" . "width" 1200 "alt" "" "loading" "eager" "fetchpriority" "high" "class" "h-auto w-full object-cover object-center") }}
+			</div>
+		{{- end }}
+	</header>
+	<div class="measure prose prose-lg prose-stone mt-10 max-w-none prose-headings:text-ink prose-h2:font-semibold prose-h2:text-camel-dark prose-h3:font-semibold prose-a:text-camel-dark prose-a:decoration-camel/40 prose-a:underline-offset-4 hover:prose-a:decoration-camel-dark prose-figcaption:text-center">
+		{{ .Content }}
+	</div>
+	<footer>
+		<section class="mt-6 flex flex-col items-center justify-center border-t border-stone-200 py-6 text-center">
+			<h2 class="font-semibold">{{ T "share_article" }}</h2>
+			{{- $share := "flex size-12 items-center justify-center rounded-full border border-stone-300 transition hover:border-camel hover:text-camel-dark" }}
+			<ul class="mt-6 flex gap-8">
+				<li><a class="{{ $share }}" target="_blank" rel="noopener noreferrer" aria-label="Facebook" href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}">{{ partial "icons/facebook" "size-6" }}</a></li>
+				<li><a class="{{ $share }}" target="_blank" rel="noopener noreferrer" aria-label="X" href="https://x.com/intent/post?text={{ .Title | urlquery }}&amp;url={{ .Permalink | urlquery }}">{{ partial "icons/x" "size-5" }}</a></li>
+				<li><a class="{{ $share }}" aria-label="{{ T "contact_email" }}" href="mailto:?subject={{ printf "%s: %s" site.Params.orgName .Title | urlquery }}&amp;body={{ .Permalink | urlquery }}">{{ partial "icons/mail" "size-5" }}</a></li>
+			</ul>
+		</section>
+		{{- if or .PrevInSection .NextInSection }}
+			<nav aria-label="{{ T "more_posts" }}" class="flex w-full flex-wrap items-center justify-between gap-3">
+				{{- with .PrevInSection }}
+					<a href="{{ .RelPermalink }}">&lsaquo; {{ .Title }}</a>
+				{{- end }}
+				{{- with .NextInSection }}
+					<a href="{{ .RelPermalink }}" class="ms-auto text-end">{{ .Title }} &rsaquo;</a>
+				{{- end }}
+			</nav>
+		{{- end }}
+	</footer>
 </article>
 {{ end }}

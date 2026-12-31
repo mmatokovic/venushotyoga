@@ -1,8 +1,8 @@
 User-agent: *
 {{- if hugo.IsProduction }}
-Disallow: /admin/
+	Disallow: /admin/
 {{- else }}
-Disallow: /
+	Disallow: /
 {{- end }}
 
 Sitemap: {{ "sitemap.xml" | absURL }}

@@ -19,12 +19,29 @@ jobs:
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .node-version
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
+
+      - name: Check Markdown and Croatian/English spelling
+        run: |
+          pnpm lint:markdown
+          pnpm lint:spelling
+
+      - name: Check Hugo template formatting
+        run: |
+          ARCHIVE=gotmplfmt_0.5.0_linux-amd64.tar.gz
+          curl -fsSL -o "$ARCHIVE" "https://github.com/gohugoio/gotmplfmt/releases/download/v0.5.0/$ARCHIVE"
+          echo "da94a672f226d8e7d50caaf202457cee55d17b095232edaf240a010f0d78a61f  $ARCHIVE" | sha256sum -c -
+          tar xzf "$ARCHIVE" gotmplfmt
+          UNFORMATTED=$(./gotmplfmt -l layouts)
+          if [ -n "$UNFORMATTED" ]; then
+            printf '%s\n' "$UNFORMATTED"
+            exit 1
+          fi
 
       - name: Install Hugo
         run: |
@@ -39,7 +56,29 @@ jobs:
         run: hugo --gc --minify --panicOnWarning
 
       - name: Check the Decap CMS config is valid YAML
-        run: pnpm dlx yaml@2 valid < static/admin/config.yml
+        run: pnpm exec yaml valid < static/admin/config.yml
 
       - name: Check no template value was blocked as unsafe (ZgotmplZ)
         run: "! grep -rl ZgotmplZ public"
+
+      - name: Install Chromium for browser checks
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Smoke-test desktop and mobile interaction
+        run: pnpm test:browser
+
+      - name: Lighthouse (mobile and desktop)
+        run: |
+          export CHROME_PATH=$(command -v google-chrome)
+          "$CHROME_PATH" --version
+          pnpm test:lighthouse
+          LHCI_FORM_FACTOR=desktop pnpm test:lighthouse
+
+      - name: Keep Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lighthouse-reports
+          path: lighthouse-reports/
+          if-no-files-found: ignore
+          retention-days: 7

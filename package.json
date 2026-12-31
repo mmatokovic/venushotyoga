@@ -6,15 +6,27 @@
   "repository": "github:mmatokovic/venushotyoga",
   "license": "Apache-2.0",
   "private": true,
-  "packageManager": "pnpm@11.0.8",
+  "packageManager": "pnpm@11.29.2",
   "devDependencies": {
+    "@cspell/dict-hr-hr": "3.1.5",
     "@hotwired/turbo": "^8.0.23",
+    "@lhci/cli": "0.18.0",
+    "@playwright/test": "1.66.1",
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/typography": "^0.5.20",
     "alpine-turbo-drive-adapter": "^2.2.0",
-    "alpinejs": "^3.17.5",
+    "alpinejs": "^3.17.6",
+    "cspell": "10.7.0",
     "keen-slider": "^6.8.6",
-    "tailwindcss": "^4.3.5"
+    "markdownlint-cli2": "0.25.0",
+    "tailwindcss": "^4.3.5",
+    "yaml": "2.9.1"
+  },
+  "scripts": {
+    "lint:markdown": "markdownlint-cli2",
+    "lint:spelling": "cspell --no-progress",
+    "test:browser": "playwright test -c .github/tests/playwright.config.cjs",
+    "test:lighthouse": "lhci autorun --config=.github/lighthouserc.cjs"
   }
 }

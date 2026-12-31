@@ -5,15 +5,15 @@
 <meta property="og:url" content="{{ .page.Permalink }}">
 <meta property="og:locale" content="{{ replace site.Language.Locale "-" "_" }}">
 {{- range .page.Translations }}
-<meta property="og:locale:alternate" content="{{ replace .Language.Locale "-" "_" }}">
+	<meta property="og:locale:alternate" content="{{ replace .Language.Locale "-" "_" }}">
 {{- end }}
 {{- if and .page.IsPage (eq .page.Section "posts") }}
-<meta property="og:type" content="article">
-<meta property="article:published_time" content="{{ .page.PublishDate.Format $rfc3339 }}">
-<meta property="article:modified_time" content="{{ .page.Lastmod.Format $rfc3339 }}">
-{{- range .page.Params.tags }}
-<meta property="article:tag" content="{{ . }}">
-{{- end }}
+	<meta property="og:type" content="article">
+	<meta property="article:published_time" content="{{ .page.PublishDate.Format $rfc3339 }}">
+	<meta property="article:modified_time" content="{{ .page.Lastmod.Format $rfc3339 }}">
+	{{- range .page.Params.tags }}
+		<meta property="article:tag" content="{{ . }}">
+	{{- end }}
 {{- else }}
-<meta property="og:type" content="website">
+	<meta property="og:type" content="website">
 {{- end }}
