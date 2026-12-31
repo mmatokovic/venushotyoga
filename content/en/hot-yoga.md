@@ -36,7 +36,6 @@ schedule:
 ---
 {{< schedule >}}
 
-
 ## Hot Yoga
 
 HOT YOGA is an intense training lasting 75 or 90 minutes, where you will increase strength, endurance, flexibility, balance, coordination, and have a good time.
@@ -51,7 +50,6 @@ HOT YOGA is Hatha yoga practiced in a room heated to 33 degrees Celsius and abou
 
 * If you think practicing in warmth isn't for you, give it 3 to 5 hours, and you'll get used to it. Long-time practitioners even seek additional heaters. During practice, you can lie down and rest anytime, allowing the warmth to relax your body and mind as in a sauna.
 {{< /read-more >}}
-
 
 ![Image alt](images/leti.jpeg)
 
@@ -71,6 +69,7 @@ The room's temperature aids in stretching, and sweating eliminates toxins. Body 
 {{< /read-more >}}
 
 {{< aside-conent src="/images/gallery170.jpg" >}}
+
 ## Groups are small, ranging from six to 12 participants
 
 The approach is individual, and instructors are familiar with the capabilities and limitations of each participant. Everyone is welcome to the classes – from complete beginners to advanced practitioners and athletes who often choose hot yoga as a complement to their sport.
@@ -78,7 +77,7 @@ The approach is individual, and instructors are familiar with the capabilities a
 
 ## Who is hot yoga not suitable for?
 
-For **pregnant women** who haven't practiced in warmth before. 
+For **pregnant women** who haven't practiced in warmth before.
 For those with multiple sclerosis, cancer, and very high blood pressure, they should consult **their doctor** before starting yoga, and we recommend yoga without elevated temperature.
 
 we also have yoga classes that are not in elevated temperatures. These are hatha yoga and restorative yoga, also suitable for all participants, as well as online classes for those who cannot attend classes in person.
@@ -96,6 +95,7 @@ Instructions for ONLINE registration:
 
 * Instructions on how to pay will also be sent to you via Email after you send a reservation for the desired classes. -->
 {{< aside-conent src="/images/bonton.jpeg"  >}}
+
 ## Etiquette
 
 When practicing yoga in a classroom environment, you practice in a community. Be patient and compassionate with yourself and others – we are all working together!

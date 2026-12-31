@@ -7,3 +7,7 @@
 .netlify
 .hugo_build.lock
 hugo_stats.json
+
+/test-results/
+/.lighthouseci/
+/lighthouse-reports/

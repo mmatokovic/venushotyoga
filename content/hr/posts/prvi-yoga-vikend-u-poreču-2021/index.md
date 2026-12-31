@@ -32,16 +32,12 @@ Draga Vjerna,  hvala tebi. Sjajna organizacija, tvoja divna energija koja je sv
 **Sanja Tancica:**
 Draga Vjerna, zahvale za organiziranje meni prvog yoga retreat weekenda. Zahvale i svim divnim ljudima za prelijepa tri dana druzenja u Porecu. Odmorila mozak, nahranila dusu. A i tijelo je vrlo zahvalno. Jedva cekam da ponovimo! Tople preporuke svima koji zeli provesti drugaciji, bolji vikend.
 
-
-
 ![Sanje](/images/img_20210414_132408_098.jpg "Sanje")
 
 **Tihana Škrinjarić:**
 Draga Vjerna, dragi Krešo, hvala na ovom nezaboravnom jogijskom susretu uz more, uz vatru uz divne ljude. Danas mi se čini kao lijepi ali prekratki san. Jedina je zamjerka, da je hrana predobra. Ali si ti zato Vjerna superwoman <3 <3 <3
 
 ![Tihana Škrinjarić](/images/img_20210414_131944_533.jpg "Tihana Škrinjarić")
-
-
 
 Pozivamo Vas na Detox vikend koji će se održati 28-30.5 također na istoj lokaciji.
 U sljedećem mailu napisat ću Vam sve detalje.

@@ -49,7 +49,7 @@ Ako još niste spremni za intenzivnije treninge, slijedećih par opisanih asana,
 **Opis asane:** Kleknemo na koljena i laktove koji se nalaze ispod ramena, a dlanovi se spoje, zatim podignemo tijelo s peta i sjedne kosti usmjerimo prema stropu. Na udah tijelo ide prema naprijed, brada prelazi ravninu dlanova, na izdah tijelo se vraća u početnu poziciju. Ponoviti 5 do 10 puta.
 **Kako djeluje:** Smiruje um i pomaže otpuštanju stresa i kod blage depresije. Rješava glavobolju,  nesanicu,  bolove u leđima i kronični  umor. Smanjuje simptome menopauze, poboljšava probavu i sprečava osteoporozu. Isteže i jača rameni obruč i ruke, te jača leđa i trbušne  mišiće.
 
-**Drvo** 
+**Drvo**
 
 ![drvo](/images/zimska4.jpg "drvo")
 

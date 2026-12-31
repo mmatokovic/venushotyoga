@@ -1,27 +1,27 @@
 {{ define "main" }}
 <div class="mx-auto max-w-7xl px-4 pb-8 sm:px-6 sm:pb-12 lg:px-8 lg:pb-16">
-  {{- with partial "utils/page-image" . }}
-  <div class="mb-4">
-    {{ partial "image" (dict "resource" . "width" 1600 "ratio" (div 21.0 9.0) "alt" "" "loading" "eager" "fetchpriority" "high" "class" "aspect-21/9 h-auto w-full max-w-full rounded-2xl object-cover") }}
-  </div>
-  {{- end }}
-  <article class="measure prose prose-lg prose-stone max-w-none prose-headings:text-ink prose-h2:font-semibold prose-h2:text-camel-dark prose-h3:font-semibold prose-a:text-camel-dark prose-a:decoration-camel/40 prose-a:underline-offset-4 hover:prose-a:decoration-camel-dark prose-ol:px-9 prose-img:my-0 prose-img:h-96 prose-img:w-full prose-img:rounded-2xl prose-img:object-contain">
-    <h1 class="sr-only">{{ .Title }}</h1>
-    {{ .Content }}
-  </article>
-  {{- $name := "" }}{{ with .File }}{{ $name = .ContentBaseName }}{{ end }}
-  <div class="mx-auto mt-12 flex max-w-208 flex-col items-center gap-4 rounded-2xl bg-cosmic-latte/70 p-6 text-center ring-1 ring-ink/5 sm:flex-row sm:justify-center sm:text-start">
-    {{- if in (slice "rejuvenation" "hot-yoga") $name }}
-      {{- with site.GetPage "/pricing" }}
-    <p class="font-medium">{{ T "see_the_prices" }}</p>
-    <a class="btn" href="{{ .RelPermalink }}{{ if eq $name "rejuvenation" }}#rejuvenation{{ else }}#hot-yoga{{ end }}">{{ T "prices" }}</a>
-      {{- end }}
-    {{- else }}
-      {{- with site.GetPage "/faq" }}
-    <p class="font-medium">{{ T "questions" }}</p>
-    <a class="btn" href="{{ .RelPermalink }}">{{ .Title }}</a>
-      {{- end }}
-    {{- end }}
-  </div>
+	{{- with partial "utils/page-image" . }}
+		<div class="mb-4">
+			{{ partial "image" (dict "resource" . "width" 1600 "ratio" (div 21.0 9.0) "alt" "" "loading" "eager" "fetchpriority" "high" "class" "aspect-21/9 h-auto w-full max-w-full rounded-2xl object-cover") }}
+		</div>
+	{{- end }}
+	<article class="measure prose prose-lg prose-stone max-w-none prose-headings:text-ink prose-h2:font-semibold prose-h2:text-camel-dark prose-h3:font-semibold prose-a:text-camel-dark prose-a:decoration-camel/40 prose-a:underline-offset-4 hover:prose-a:decoration-camel-dark prose-ol:px-9 prose-img:my-0 prose-img:h-96 prose-img:w-full prose-img:rounded-2xl prose-img:object-contain">
+		<h1 class="sr-only">{{ .Title }}</h1>
+		{{ .Content }}
+	</article>
+	{{- $name := "" }}{{ with .File }}{{ $name = .ContentBaseName }}{{ end }}
+	<div class="mx-auto mt-12 flex max-w-208 flex-col items-center gap-4 rounded-2xl bg-cosmic-latte/70 p-6 text-center ring-1 ring-ink/5 sm:flex-row sm:justify-center sm:text-start">
+		{{- if in (slice "rejuvenation" "hot-yoga") $name }}
+			{{- with site.GetPage "/pricing" }}
+				<p class="font-medium">{{ T "see_the_prices" }}</p>
+				<a class="btn" href="{{ .RelPermalink }}{{ if eq $name "rejuvenation" }}#rejuvenation{{ else }}#hot-yoga{{ end }}">{{ T "prices" }}</a>
+			{{- end }}
+		{{- else }}
+			{{- with site.GetPage "/faq" }}
+				<p class="font-medium">{{ T "questions" }}</p>
+				<a class="btn" href="{{ .RelPermalink }}">{{ .Title }}</a>
+			{{- end }}
+		{{- end }}
+	</div>
 </div>
 {{ end }}

@@ -6,63 +6,64 @@
 {{- range slice "facebook" "instagram" "youtube" }}{{ with index $links . }}{{ $sameAs = $sameAs | append . }}{{ end }}{{ end }}
 
 {{- if .IsHome }}
-  {{- $business := dict
-    "@type" "HealthClub"
-    "@id" (printf "%s#business" $home)
-    "name" site.Params.orgName
-    "url" $home
-    "description" site.Params.description
-    "sameAs" $sameAs
-  }}
-  {{- with $logo }}{{ $business = merge $business (dict "logo" . "image" .) }}{{ end }}
-  {{- with $links.tel }}{{ $business = merge $business (dict "telephone" (partial "utils/phone-intl" .)) }}{{ end }}
-  {{- with $links.mail }}{{ $business = merge $business (dict "email" .) }}{{ end }}
-  {{- with hugo.Data.location }}
-    {{- $business = merge $business (dict
-      "address" (dict "@type" "PostalAddress" "streetAddress" .address.streetAddress "addressLocality" .address.addressLocality "postalCode" .address.postalCode "addressCountry" .address.addressCountry)
-      "geo" (dict "@type" "GeoCoordinates" "latitude" .geo.latitude "longitude" .geo.longitude)
-    ) }}
-  {{- end }}
-  {{- $hours := slice }}
-  {{- range hugo.Data.openingHours }}
-    {{- if ne .opens .closes }}
-      {{- $hours = $hours | append (dict "@type" "OpeningHoursSpecification" "dayOfWeek" .days "opens" .opens "closes" .closes) }}
-    {{- end }}
-  {{- end }}
-  {{- with $hours }}{{ $business = merge $business (dict "openingHoursSpecification" .) }}{{ end }}
-  {{- $website := dict
-    "@type" "WebSite"
-    "@id" (printf "%s#website" $home)
-    "name" site.Params.orgName
-    "url" $home
-    "inLanguage" site.Language.Locale
-    "publisher" (dict "@id" (printf "%s#business" $home))
-  }}
+	{{- $business := dict
+		"@type" "HealthClub"
+		"@id" (printf "%s#business" $home)
+		"name" site.Params.orgName
+		"url" $home
+		"description" site.Params.description
+		"sameAs" $sameAs
+	}}
+	{{- with $logo }}{{ $business = merge $business (dict "logo" . "image" .) }}{{ end }}
+	{{- with $links.tel }}{{ $business = merge $business (dict "telephone" (partial "utils/phone-intl" .)) }}{{ end }}
+	{{- with $links.mail }}{{ $business = merge $business (dict "email" .) }}{{ end }}
+	{{- with hugo.Data.location }}
+		{{- $business = merge $business (dict
+			"address" (dict "@type" "PostalAddress" "streetAddress" .address.streetAddress "addressLocality" .address.addressLocality "postalCode" .address.postalCode "addressCountry" .address.addressCountry)
+			"geo" (dict "@type" "GeoCoordinates" "latitude" .geo.latitude "longitude" .geo.longitude)
+		)
+		}}
+	{{- end }}
+	{{- $hours := slice }}
+	{{- range hugo.Data.openingHours }}
+		{{- if ne .opens .closes }}
+			{{- $hours = $hours | append (dict "@type" "OpeningHoursSpecification" "dayOfWeek" .days "opens" .opens "closes" .closes) }}
+		{{- end }}
+	{{- end }}
+	{{- with $hours }}{{ $business = merge $business (dict "openingHoursSpecification" .) }}{{ end }}
+	{{- $website := dict
+		"@type" "WebSite"
+		"@id" (printf "%s#website" $home)
+		"name" site.Params.orgName
+		"url" $home
+		"inLanguage" site.Language.Locale
+		"publisher" (dict "@id" (printf "%s#business" $home))
+	}}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $website $business) | jsonify | safeJS }}</script>
 
 {{- else if and .IsPage (eq .Section "posts") }}
-  {{- $rfc3339 := "2006-01-02T15:04:05Z07:00" }}
-  {{- $publisher := dict "@type" "HealthClub" "@id" (printf "%s#business" $home) "name" site.Params.orgName "url" $home }}
-  {{- with $logo }}
-    {{- $publisher = merge $publisher (dict "logo" (dict "@type" "ImageObject" "url" .)) }}
-  {{- end }}
-  {{- $schema := dict
-    "@context" "https://schema.org"
-    "@type" "BlogPosting"
-    "headline" .Title
-    "description" (or .Description (.Summary | plainify | htmlUnescape))
-    "inLanguage" site.Language.Locale
-    "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
-    "url" .Permalink
-    "author" (dict "@type" "Person" "name" (or .Params.author site.Params.author.name))
-    "publisher" $publisher
-    "datePublished" (.PublishDate.Format $rfc3339)
-    "dateModified" (.Lastmod.Format $rfc3339)
-    "wordCount" .WordCount
-  }}
-  {{- with partial "utils/page-image" . }}
-    {{- $schema = merge $schema (dict "image" (.Process "resize 1200x webp").Permalink) }}
-  {{- end }}
-  {{- with .Params.keywords }}{{ $schema = merge $schema (dict "keywords" .) }}{{ end }}
+	{{- $rfc3339 := "2006-01-02T15:04:05Z07:00" }}
+	{{- $publisher := dict "@type" "HealthClub" "@id" (printf "%s#business" $home) "name" site.Params.orgName "url" $home }}
+	{{- with $logo }}
+		{{- $publisher = merge $publisher (dict "logo" (dict "@type" "ImageObject" "url" .)) }}
+	{{- end }}
+	{{- $schema := dict
+		"@context" "https://schema.org"
+		"@type" "BlogPosting"
+		"headline" .Title
+		"description" (or .Description (.Summary | plainify | htmlUnescape))
+		"inLanguage" site.Language.Locale
+		"mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+		"url" .Permalink
+		"author" (dict "@type" "Person" "name" (or .Params.author site.Params.author.name))
+		"publisher" $publisher
+		"datePublished" (.PublishDate.Format $rfc3339)
+		"dateModified" (.Lastmod.Format $rfc3339)
+		"wordCount" .WordCount
+	}}
+	{{- with partial "utils/page-image" . }}
+		{{- $schema = merge $schema (dict "image" (.Process "resize 1200x webp").Permalink) }}
+	{{- end }}
+	{{- with .Keywords }}{{ $schema = merge $schema (dict "keywords" .) }}{{ end }}
 <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
 {{- end }}

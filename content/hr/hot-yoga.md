@@ -37,7 +37,6 @@ schedule:
 
 {{< schedule >}}
 
-
 ## Hot Yoga
 
 HOT YOGA je intenzivan trening u trajanju 75 ili 90 minuta, na kojem ćete povećati snagu, izdržljivost, fleksibilnost, ravnotežu, koordinaciju i uz to se dobro zabaviti.
@@ -52,7 +51,6 @@ HOT YOGA je Hatha yoga koja se izvodi u prostoriji zagrijanoj na 33 stupnjeva Ce
 
 * Ukoliko mislite da vježbanje na toplini nije za vas dajte si 3 do 5 sati i naviknut ćete se na nju. Dugogodišnji vježbači traže i grijalicu više. Tijekom vježbanja, bilo kada možete se leći i odmoriti pa dopustiti toplini da opusti vaše tijelo i um kao u sauni
 {{< /read-more >}}
-
 
 ![Image alt](images/leti.jpeg)
 
@@ -72,6 +70,7 @@ Temperatura u dvorani pomaže kod istezanja, te se znojenjem izbacuju toxini. De
 {{< /read-more >}}
 
 {{< aside-conent src="/images/gallery170.jpg" >}}
+
 ## Grupe su male, od šest do 12 polaznika
 
 Pristup je individualan i instruktorice poznaju mogućnosti i boljke svakog polaznika. Na satove su dobro došli svi – od potpunih početnika do naprednih vježbača i sportaša koji često biraju hot yogu kao nadopunu svom sportu.
@@ -79,7 +78,7 @@ Pristup je individualan i instruktorice poznaju mogućnosti i boljke svakog pola
 
 ## Za koga hot yoga nije primjerena
 
-Za **trudnice** koje do sada nisu vježbale na toplini. 
+Za **trudnice** koje do sada nisu vježbale na toplini.
 Za oboljele od multiple skleroze, karcinoma i vrlo visokog tlaka trebali bi konzultirati **svog liječnika** prije početka vježbanja a preporučamo im yogu bez povišene temperature.
 
  imamo i satove yoge koja nije na povišenoj temperature. To su hatha yoga i restorativna yoga takođe prikladni za sve polaznike te on-line satove za sve one koji nisu u mogućnosti prisustvovati satovima u dvorani
@@ -97,6 +96,7 @@ Upute za ONLINE prijavu:
 
 * Upute o načinu plaćanja također ćete dobiti putem E-maila, nakon što pošaljete rezervaciju željenih satova. -->
 {{< aside-conent src="/images/bonton.jpeg"  >}}
+
 ## Bonton
 
 Kada vježbate jogu u razrednom okruženju, vježbate u zajednici. Budite strpljivi i suosjećajni sa sobom i drugima – svi radimo zajedno!

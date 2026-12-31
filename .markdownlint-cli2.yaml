@@ -1,0 +1,10 @@
+globs:
+  - 'README.md'
+  - 'content/**/*.md'
+config:
+  MD013: false # Prose is kept as paragraphs, including CMS-generated text.
+  MD033: false # Hugo supports inline HTML in author content.
+  MD041: false # Hugo derives the first heading from front matter.
+  MD026: false # Punctuation is meaningful in questions and editorial headings.
+  MD036: false # Existing emphasis-only paragraphs are intentional editorial styles.
+  MD060: false # CMS tables use compact columns, not padded source formatting.

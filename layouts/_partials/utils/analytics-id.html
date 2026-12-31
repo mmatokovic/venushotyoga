@@ -1,5 +1,5 @@
 {{- $id := "" }}
 {{- if hugo.IsProduction }}
-  {{- with site.Config.Services.GoogleAnalytics.ID }}{{ $id = . }}{{ end }}
+	{{- with site.Config.Services.GoogleAnalytics.ID }}{{ $id = . }}{{ end }}
 {{- end }}
 {{- return $id }}

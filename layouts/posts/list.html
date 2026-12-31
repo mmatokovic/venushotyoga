@@ -1,38 +1,38 @@
 {{ define "main" }}
 <div class="mx-auto max-w-7xl px-4 pb-8 sm:px-6 sm:pb-12 lg:px-8 lg:pb-16">
-  <h1 class="sr-only">{{ .Title }}</h1>
-  {{- range slice (dict "category" "blog" "heading" (T "blogs") "ratio" 1.6) (dict "category" "ebook" "heading" (T "ebooks")) }}
-    {{- $section := . }}
-    {{- with where $.RegularPages "Params.category" .category }}
-  <section class="text-stone-600">
-    <div class="mx-auto my-8 max-w-2xl text-center">
-      <h2 class="text-3xl font-semibold text-camel-dark sm:text-4xl">{{ $section.heading }}</h2>
-    </div>
-    <ul class="grid gap-8 py-5 md:grid-cols-3">
-      {{- range . }}
-      <li>
-        <article class="group h-full overflow-hidden rounded-2xl bg-white shadow-xs ring-1 ring-stone-200 transition duration-300 hover:-translate-y-0.5 hover:shadow-lg motion-reduce:transform-none">
-          <a href="{{ .RelPermalink }}" class="block">
-            {{- with partial "utils/page-image" . }}
-            <div class="overflow-hidden">
-              {{ partial "image" (dict "sizes" "(min-width: 768px) 33vw, 100vw" "resource" . "width" 600 "ratio" $section.ratio "alt" "" "class" "w-full object-cover object-center transition duration-500 group-hover:scale-105") }}
-            </div>
-            {{- end }}
-            <div class="bg-white p-4 sm:p-6">
-              <time class="block text-xs text-stone-500" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format site.Params.dateFormat }}</time>
-              {{- with .Params.tags }}
-              <p class="mb-1 text-xs font-medium tracking-widest text-stone-600 capitalize">{{ delimit . ", " }}</p>
-              {{- end }}
-              <h3 class="mt-0.5 text-lg text-ink">{{ .Title }}</h3>
-              <p class="mt-2 line-clamp-3 text-sm/relaxed text-stone-500">{{ .Summary | plainify | htmlUnescape }}</p>
-            </div>
-          </a>
-        </article>
-      </li>
-      {{- end }}
-    </ul>
-  </section>
-    {{- end }}
-  {{- end }}
+	<h1 class="sr-only">{{ .Title }}</h1>
+	{{- range slice (dict "category" "blog" "heading" (T "blogs") "ratio" 1.6) (dict "category" "ebook" "heading" (T "ebooks")) }}
+		{{- $section := . }}
+		{{- with where $.RegularPages "Params.category" .category }}
+			<section class="text-stone-600">
+				<div class="mx-auto my-8 max-w-2xl text-center">
+					<h2 class="text-3xl font-semibold text-camel-dark sm:text-4xl">{{ $section.heading }}</h2>
+				</div>
+				<ul class="grid gap-8 py-5 md:grid-cols-3">
+					{{- range . }}
+						<li>
+							<article class="group h-full overflow-hidden rounded-2xl bg-white shadow-xs ring-1 ring-stone-200 transition duration-300 hover:-translate-y-0.5 hover:shadow-lg motion-reduce:transform-none">
+								<a href="{{ .RelPermalink }}" class="block">
+									{{- with partial "utils/page-image" . }}
+										<div class="overflow-hidden">
+											{{ partial "image" (dict "sizes" "(min-width: 768px) 33vw, 100vw" "resource" . "width" 600 "ratio" $section.ratio "alt" "" "class" "w-full object-cover object-center transition duration-500 group-hover:scale-105") }}
+										</div>
+									{{- end }}
+									<div class="bg-white p-4 sm:p-6">
+										<time class="block text-xs text-stone-500" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format site.Params.dateFormat }}</time>
+										{{- with .Params.tags }}
+											<p class="mb-1 text-xs font-medium tracking-widest text-stone-600 capitalize">{{ delimit . ", " }}</p>
+										{{- end }}
+										<h3 class="mt-0.5 text-lg text-ink">{{ .Title }}</h3>
+										<p class="mt-2 line-clamp-3 text-sm/relaxed text-stone-500">{{ .Summary | plainify | htmlUnescape }}</p>
+									</div>
+								</a>
+							</article>
+						</li>
+					{{- end }}
+				</ul>
+			</section>
+		{{- end }}
+	{{- end }}
 </div>
 {{ end }}

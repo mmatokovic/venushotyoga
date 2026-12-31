@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- if not hugo.IsProduction }}
-<meta name="robots" content="noindex">
+	<meta name="robots" content="noindex">
 {{- end }}
 {{ hugo.Generator }}
 {{- $title := printf "%s | %s" .Title site.Title }}
@@ -9,48 +9,48 @@
 <title>{{ $title }}</title>
 {{- $description := .Description }}
 {{- if and (not $description) .IsPage }}
-  {{- $description = .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 160 }}
+	{{- $description = .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 160 }}
 {{- end }}
 <meta name="description" content="{{ or $description site.Params.description }}">
 <meta name="author" content="{{ or .Params.author site.Params.author.name }}">
-{{- with .Params.keywords }}
-<meta name="keywords" content="{{ delimit . ", " }}">
+{{- with .Keywords }}
+	<meta name="keywords" content="{{ delimit . ", " }}">
 {{- end }}
 <link rel="canonical" href="{{ .Permalink }}">
 {{- with site.Params.favicon | resources.Get }}
-<link rel="icon" type="image/png" sizes="32x32" href="{{ (.Process "resize 32x32 png" | resources.Copy "favicon-32x32.png").RelPermalink }}">
-<link rel="icon" type="image/png" sizes="192x192" href="{{ (.Process "resize 192x192 png" | resources.Copy "favicon.png").RelPermalink }}">
-<link rel="apple-touch-icon" href="{{ (.Process "resize 180x180 png" | resources.Copy "apple-touch-icon.png").RelPermalink }}">
+	<link rel="icon" type="image/png" sizes="32x32" href="{{ (.Process "resize 32x32 png" | resources.Copy "favicon-32x32.png").RelPermalink }}">
+	<link rel="icon" type="image/png" sizes="192x192" href="{{ (.Process "resize 192x192 png" | resources.Copy "favicon.png").RelPermalink }}">
+	<link rel="apple-touch-icon" href="{{ (.Process "resize 180x180 png" | resources.Copy "apple-touch-icon.png").RelPermalink }}">
 {{- end }}
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" href="{{ "fonts/alegreya-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 {{- if eq site.Language.Lang "hr" }}
-<link rel="preload" href="{{ "fonts/alegreya-latin-ext-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="{{ "fonts/alegreya-latin-ext-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 {{- end }}
 {{- range .AllTranslations }}
-<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+	<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
 {{- end }}
 {{- with index .AllTranslations 0 }}
-<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+	<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
 {{- end }}
 {{- $shareImage := "" }}
 {{- with or (partial "utils/page-image" .) (resources.Get site.Params.shareImage) }}
-  {{- $shareImage = .Process "fill 1200x630 jpg" }}
+	{{- $shareImage = .Process "fill 1200x630 jpg" }}
 {{- end }}
 <meta name="twitter:card" content="{{ if $shareImage }}summary_large_image{{ else }}summary{{ end }}">
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ or $description site.Params.description }}">
 {{ partial "opengraph.html" (dict "page" . "title" $title "description" (or $description site.Params.description)) }}
 {{- with $shareImage }}
-<meta property="og:image" content="{{ .Permalink }}">
-<meta property="og:image:width" content="{{ .Width }}">
-<meta property="og:image:height" content="{{ .Height }}">
-<meta name="twitter:image" content="{{ .Permalink }}">
+	<meta property="og:image" content="{{ .Permalink }}">
+	<meta property="og:image:width" content="{{ .Width }}">
+	<meta property="og:image:height" content="{{ .Height }}">
+	<meta name="twitter:image" content="{{ .Permalink }}">
 {{- end }}
 {{ partial "analytics" . }}
 {{ partial "head/site_schema" . }}
 {{ with (templates.Defer (dict "key" "global")) }}
-  {{ partial "head/css" . }}
+	{{ partial "head/css" . }}
 {{ end }}
 {{ partialCached "jslibs/turbo/script-src" "-" }}
 {{ partialCached "jslibs/alpinejs/script-src" "-" }}
